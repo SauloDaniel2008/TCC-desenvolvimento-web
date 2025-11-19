@@ -4,17 +4,6 @@
     box-sizing: border-box;
 }
 
-header{
-    background-color: cadetblue;
-    border-radius: 100px;
-    text-align: center;
-    
-    
-}
-
 body{
-    background-image: url(./Imagens/Salão\ de\ fundo.png);
-    background-position: center;
-    background-size: cover;
-
+    background-color:rgb(70, 68, 66);
 }
